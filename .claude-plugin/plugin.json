@@ -1,0 +1,8 @@
+{
+  "name": "concept-shelf",
+  "description": "질문에 먼저 설명해 주고, 그 내용을 개념별 정리본으로 outputs/에 통합 저장하는 스킬. 같은 개념을 다시 물으면 기존 파일에 합치고 목차를 갱신한다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "insooojin"
+  }
+}
